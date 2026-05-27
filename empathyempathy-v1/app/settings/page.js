@@ -1,0 +1,1 @@
+export default function Page(){return <div className='container'><h1>Settings</h1><div className='card'>5‑day free trial • Empathy Plus mock UI</div></div>}

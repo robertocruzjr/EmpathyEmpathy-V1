@@ -1,0 +1,1 @@
+export default function Page(){return <div className='container'><h1>Onboarding</h1><div className='card'><p>What would you like help understanding?</p><ul><li>Anxiety</li><li>Focus</li><li>Mood</li></ul><a className='btn' href='/dashboard'>Continue</a></div></div>}

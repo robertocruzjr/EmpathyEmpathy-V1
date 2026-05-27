@@ -1,0 +1,1 @@
+export default function Page(){return <div className='container'><h1>Local Resources</h1><div className='card'><p>ZIP code</p><input placeholder='92831'/><p>Therapists • Clinics • Support Groups</p></div></div>}

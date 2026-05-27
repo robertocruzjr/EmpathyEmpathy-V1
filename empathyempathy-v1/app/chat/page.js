@@ -1,0 +1,1 @@
+export default function Page(){return <div className='container'><h1>Guide Chat</h1><div className='card'><p><b>You:</b> I feel overwhelmed.</p><p><b>Guide:</b> Overwhelm can relate to stress, anxiety, burnout, or emotional overload. Would you like to explore patterns?</p></div></div>}

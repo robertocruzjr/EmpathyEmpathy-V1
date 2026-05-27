@@ -1,0 +1,8 @@
+
+html,body{margin:0;font-family:Arial,sans-serif;background:#f6fbfa;color:#24343a}
+a{text-decoration:none;color:inherit}
+.nav{display:flex;justify-content:space-between;padding:20px 8%;background:#eef7f5}
+.container{padding:60px 8%}
+.card{background:#fff;border-radius:20px;padding:20px;box-shadow:0 4px 14px rgba(0,0,0,.08);margin:12px 0}
+.btn{display:inline-block;padding:12px 18px;background:#5d7d74;color:white;border-radius:999px;margin-right:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
